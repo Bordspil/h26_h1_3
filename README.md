@@ -338,3 +338,5 @@ Bogi Rögnvaldsson og Wisamismael Dareb Nasser
      inkscape:label="Layer 2"
      transform="translate(177.48542,-84.616672)" />
 </svg>
+
+<img width="780" height="411" alt="{F3F4294D-DF94-46F8-87EB-C5F5F24A3687}" src="https://github.com/user-attachments/assets/7753e342-13b2-4c21-9928-0c0f443c84fa" />
