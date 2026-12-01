@@ -19,26 +19,7 @@ Bogi Rögnvaldsson og Wisamismael Dareb Nasser
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:document-units="mm"
-     inkscape:zoom="0.51339146"
-     inkscape:cx="747.96725"
-     inkscape:cy="534.67972"
-     inkscape:window-width="1050"
-     inkscape:window-height="1144"
-     inkscape:window-x="-9"
-     inkscape:window-y="0"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="layer1"
-     showguides="true" />
+
   <defs
      id="defs1">
     <rect
