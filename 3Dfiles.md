@@ -17,3 +17,5 @@ https://makerworld.com/en/models/1829314-toyota-land-cruiser#profileId-1953217
 https://makerworld.com/en/models/2504812-ferrari-sf90-2025-model#profileId-2829440
 <img width="400" height="300" alt="2025-07-30_f703e77c907e3" src="https://github.com/user-attachments/assets/112c55a3-c7a8-4e1d-96a1-abc5c1191bac" />
 https://makerworld.com/en/models/1184843-beamng-ibishu-pigeon-toy-car-100-3d-printed#profileId-1195713
+
+Make it 75% plz 
