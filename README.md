@@ -1,5 +1,9 @@
 # h26_h1_3
 Bogi Rögnvaldsson og Wisamismael Dareb Nasser
+
+
+<img width="1600" height="1074" alt="WhatsApp Image 2026-12-02 at 8 44 20 AM" src="https://github.com/user-attachments/assets/0e69cf09-9f5f-4418-9183-d8368cc35fc2" />
+
 <img width="1526" height="912" alt="Bordspil_lok(235x400)" src="https://github.com/user-attachments/assets/bec428b8-f574-42c1-9d68-afbd8de54695" />
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
